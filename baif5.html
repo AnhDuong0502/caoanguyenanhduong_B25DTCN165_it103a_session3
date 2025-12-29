@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 5</title>
+</head>
+<body>
+    <form action="">
+        <table>
+            <tr>
+                <td>Họ và tên:</td>
+                <td><input type="text" name="fullname"></td>
+            </tr>
+            <tr>
+                <td>Ngày sinh</td>
+                <td><input type="date" name="bitthday " placeholder="dd/mm/yyyy"></td>
+            </tr>
+            <tr>
+                <td>giới tính</td>
+                <td>
+                    <input type="radio" name="gender" id =male value="male">
+                    <label for="male">Nam</label>
+                    <input type="radio" name="gender" id =female value="female">
+                    <label for="female">Nữ</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Số điện thoại</td>
+                <td><input type="tel" name="phone"></td>
+            </tr>
+            <tr>
+                <td>Email</td>
+                <td><input type="email" name="email"></td>
+               
+            </tr>
+            <tr>
+                <td>Vai trò trong nhóm</td>
+                <td><textarea name="" id=""></textarea></td>
+            </tr>
+            <tr>
+                <td>Vai trò trong nhóm</td>
+            <td><select name="role" id="">
+                <option value="leader">Nhóm trưởng</option>
+                <option value="member">Nhóm phó</option>
+                <option value="member">Thành viên</option>
+            </select></td>
+        </tr>
+            <tr>
+                <td>Sở thích</td>
+                <td><input type="text" name="hobbies"></td>
+            </tr>
+            <tr>
+                <td>Kỹ năng</td>
+            <td><textarea name="skill" id=""></textarea></td>
+        </tr>
+            <tr>
+                <td>Thời gian rảnh</td>
+               <td>
+    <input type="checkbox" id="sang">
+    <label for="sang">Sáng</label>
+
+    <input type="checkbox" id="chieu">
+    <label for="chieu">Chiều</label>
+
+    <input type="checkbox" id="toi">
+    <label for="toi">Tối</label>
+</td>
+
+        </tr>
+            <tr><td>Lý do tham gia nhóm</td>
+
+                <td><textarea name="reason" id=""></textarea></td>
+                </tr>
+            <tr>
+                <td>Màu yêu thích</td>
+            <td><input type="color"></td>
+        </tr>
+            <tr>
+             <td>Đăng ký nhận ban tin</td>
+            <td><input type="checkbox" name="newsletter" id="có">
+            <label for="có">Có</label>
+        </td>
+
+        </tr>
+            <tr>
+                <td>Nhận thông báo qua</td>
+                <td>
+                    <input type="radio"name="text" id="sms" value="sms">
+                    <label for="sms">SMS</label>
+                    <input type="radio"name="email" id="email" value="email">   
+                    <label for="email">Email</label>
+                </td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="Đăng ký thành viên"></td>
+                
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
